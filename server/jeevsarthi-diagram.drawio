@@ -1,0 +1,237 @@
+<mxfile host="app.diagrams.net" modified="2025-12-04T12:00:00Z" agent="Jeevsarthi ERD" version="22.0.0" editor="draw.io">
+  <diagram id="system-architecture" name="System Architecture">
+    <mxGraphModel dx="1420" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="webClient" value="Web Client&#10;(React + Tailwind)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4CAF50;fontColor=#ffffff;" vertex="1">
+          <mxGeometry x="80" y="80" width="160" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="mobileClient" value="Mobile App&#10;(React Native)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2196F3;fontColor=#ffffff;" vertex="1">
+          <mxGeometry x="80" y="180" width="160" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="apiServer" value="Node.js Server&#10;(Express API, Port 5000)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF9800;fontColor=#000000;" vertex="1">
+          <mxGeometry x="360" y="120" width="220" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="authGroup" value="Auth &amp; Security" style="swimlane=1;childLayout=stackLayout;horizontal=1;rounded=1;html=1;fontStyle=1;" vertex="1">
+          <mxGeometry x="640" y="40" width="220" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="jwtAuth" value="JWT Auth" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="authGroup">
+          <mxGeometry x="0" y="0" width="200" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="googleAuth" value="Google OAuth" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="authGroup">
+          <mxGeometry x="0" y="40" width="200" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="didAuth" value="DID Auth / Phone Auth" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="authGroup">
+          <mxGeometry x="0" y="80" width="200" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="firebaseAuth" value="Firebase (Mobile Auth)" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="authGroup">
+          <mxGeometry x="0" y="120" width="200" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="coreServices" value="Core Backend Services" style="swimlane=1;rounded=1;html=1;fontStyle=1;" vertex="1">
+          <mxGeometry x="360" y="240" width="260" height="230" as="geometry"/>
+        </mxCell>
+        <mxCell id="svcAuth" value="Auth Service" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="coreServices">
+          <mxGeometry x="10" y="30" width="230" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="svcAnimal" value="Animal Service" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="coreServices">
+          <mxGeometry x="10" y="65" width="230" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="svcTreatment" value="Treatment Service" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="coreServices">
+          <mxGeometry x="10" y="100" width="230" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="svcConsult" value="Consultation &amp; Chat Service" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="coreServices">
+          <mxGeometry x="10" y="135" width="230" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="svcLab" value="Lab &amp; MRL Service" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="coreServices">
+          <mxGeometry x="10" y="170" width="230" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="svcAlert" value="Alert &amp; Notification Service" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="coreServices">
+          <mxGeometry x="10" y="205" width="230" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="extServices" value="External / Supporting Services" style="swimlane=1;rounded=1;html=1;fontStyle=1;" vertex="1">
+          <mxGeometry x="680" y="260" width="260" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="mlService" value="ML Service&#10;(Python Flask, /ml/predict)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9C27B0;fontColor=#ffffff;" vertex="1" parent="extServices">
+          <mxGeometry x="10" y="30" width="230" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="faceService" value="Face Recognition Service" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="extServices">
+          <mxGeometry x="10" y="75" width="230" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="socketService" value="Socket.IO&#10;(Real-time Alerts/Chat)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F44336;fontColor=#ffffff;" vertex="1" parent="extServices">
+          <mxGeometry x="10" y="115" width="230" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="smsService" value="SMS / WhatsApp (Twilio / MSG91)" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="extServices">
+          <mxGeometry x="10" y="155" width="230" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="dbLayer" value="" style="swimlane=1;rounded=1;html=1;fillColor=#E0E0E0;" vertex="1">
+          <mxGeometry x="360" y="520" width="580" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="mongoDB" value="MongoDB&#10;(Users, Animals, Treatments, LabTests, Alerts, etc.)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#47A248;fontColor=#ffffff;" vertex="1" parent="dbLayer">
+          <mxGeometry x="40" y="40" width="220" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="blockchain" value="BlockchainRecord&#10;(SHA256 Hashes + QR Traceability)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#795548;fontColor=#ffffff;" vertex="1" parent="dbLayer">
+          <mxGeometry x="320" y="40" width="220" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="cronJobs" value="Cron Jobs&#10;(Withdrawal Check, Alerts)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFC107;" vertex="1">
+          <mxGeometry x="80" y="520" width="220" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="webClient" target="apiServer" style="endArrow=block;rounded=0;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="mobileClient" target="apiServer" style="endArrow=block;rounded=0;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="apiServer" target="authGroup" style="endArrow=block;dashed=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="apiServer" target="coreServices" style="endArrow=block;rounded=0;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="coreServices" target="extServices" style="endArrow=block;dashed=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="coreServices" target="dbLayer" style="endArrow=block;rounded=0;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="extServices" target="dbLayer" style="endArrow=block;dashed=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="cronJobs" target="dbLayer" style="endArrow=block;dashed=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="cronJobs" target="coreServices" style="endArrow=block;dashed=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="erd-diagram" name="ER Diagram">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="entUser" value="USER&#10;-------------&#10;_id (PK)&#10;name&#10;email&#10;password&#10;role&#10;phone&#10;state&#10;district" style="shape=swimlane;rounded=1;html=1;childLayout=stackLayout;horizontal=0;" vertex="1">
+          <mxGeometry x="80" y="80" width="220" height="200" as="geometry"/>
+        </mxCell>
+        <mxCell id="entAnimal" value="ANIMAL&#10;-------------&#10;_id (PK)&#10;farmerId (FK User)&#10;pashuAadhaarId (UK)&#10;tagId (UK)&#10;species&#10;breed&#10;gender&#10;dateOfBirth" style="shape=swimlane;rounded=1;html=1;horizontal=0;" vertex="1">
+          <mxGeometry x="400" y="60" width="240" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="entTreatment" value="TREATMENT&#10;-------------&#10;_id (PK)&#10;farmerId (FK User)&#10;animalId (FK Animal)&#10;vetId (FK User)&#10;medicine&#10;drugType&#10;dosage&#10;dateGiven&#10;withdrawalPeriod&#10;withdrawalEndDate&#10;status&#10;blockchainHash" style="shape=swimlane;rounded=1;html=1;horizontal=0;" vertex="1">
+          <mxGeometry x="740" y="40" width="260" height="260" as="geometry"/>
+        </mxCell>
+        <mxCell id="entLabTest" value="LAB_TEST&#10;-------------&#10;_id (PK)&#10;sampleId (UK)&#10;animalId (FK Animal)&#10;farmerId (FK User)&#10;labOfficerId (FK User)&#10;medicineTested&#10;mrlValue&#10;allowedLimit&#10;status&#10;blockchainHash" style="shape=swimlane;rounded=1;html=1;horizontal=0;" vertex="1">
+          <mxGeometry x="1120" y="40" width="260" height="260" as="geometry"/>
+        </mxCell>
+        <mxCell id="entPrescription" value="PRESCRIPTION&#10;-------------&#10;_id (PK)&#10;animalId (FK Animal)&#10;farmerId (FK User)&#10;vetId (FK User)&#10;disease&#10;symptoms[]&#10;medicines[]&#10;status&#10;chemistStatus&#10;farmerStatus" style="shape=swimlane;rounded=1;html=1;horizontal=0;" vertex="1">
+          <mxGeometry x="400" y="340" width="260" height="240" as="geometry"/>
+        </mxCell>
+        <mxCell id="entConsultation" value="CONSULTATION&#10;-------------&#10;_id (PK)&#10;farmerId (FK User)&#10;vetId (FK User)&#10;animalId (FK Animal)&#10;symptom&#10;location(lat,lng)&#10;status&#10;radius" style="shape=swimlane;rounded=1;html=1;horizontal=0;" vertex="1">
+          <mxGeometry x="80" y="360" width="240" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="entMessage" value="MESSAGE&#10;-------------&#10;_id (PK)&#10;consultationId (FK)&#10;senderId (FK User)&#10;senderRole&#10;text&#10;image&#10;read" style="shape=swimlane;rounded=1;html=1;horizontal=0;" vertex="1">
+          <mxGeometry x="80" y="640" width="240" height="200" as="geometry"/>
+        </mxCell>
+        <mxCell id="entAlert" value="ALERT&#10;-------------&#10;_id (PK)&#10;farmerId (FK User)&#10;animalId (FK Animal)&#10;treatmentId (FK)&#10;labTestId (FK)&#10;type (safe/warning/violation)&#10;title&#10;message&#10;severity&#10;readStatus" style="shape=swimlane;rounded=1;html=1;horizontal=0;" vertex="1">
+          <mxGeometry x="740" y="340" width="260" height="240" as="geometry"/>
+        </mxCell>
+        <mxCell id="entBlockchain" value="BLOCKCHAIN_RECORD&#10;-------------&#10;_id (PK)&#10;hash (UK)&#10;type&#10;referenceId (FK)&#10;referenceModel&#10;data&#10;previousHash" style="shape=swimlane;rounded=1;html=1;horizontal=0;" vertex="1">
+          <mxGeometry x="1120" y="360" width="260" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="entFarmerProfile" value="FARMER_PROFILE&#10;-------------&#10;_id (PK)&#10;farmerId (FK User)&#10;fullName&#10;mobileNumber&#10;aadhaarNumber&#10;state&#10;district&#10;farmType&#10;amuComplianceScore" style="shape=swimlane;rounded=1;html=1;horizontal=0;" vertex="1">
+          <mxGeometry x="400" y="640" width="260" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="entVetProfile" value="VET_PROFILE&#10;-------------&#10;_id (PK)&#10;vetId (FK User)&#10;name&#10;registrationNumber (UK)&#10;clinicName&#10;clinicAddress&#10;location&#10;availability[]&#10;isVerified&#10;rating" style="shape=swimlane;rounded=1;html=1;horizontal=0;" vertex="1">
+          <mxGeometry x="740" y="640" width="260" height="240" as="geometry"/>
+        </mxCell>
+        <mxCell id="entAnimalHealthCard" value="ANIMAL_HEALTH_CARD&#10;-------------&#10;_id (PK)&#10;animalId (FK Animal)&#10;farmerId (FK User)&#10;qrCodeValue (UK)&#10;isActive" style="shape=swimlane;rounded=1;html=1;horizontal=0;" vertex="1">
+          <mxGeometry x="1120" y="640" width="260" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="entTestOrder" value="TEST_ORDER&#10;-------------&#10;_id (PK)&#10;animalId (FK Animal)&#10;farmerId (FK User)&#10;vetId (FK User)&#10;labOfficerId (FK User)&#10;testType&#10;status&#10;prescriptionId (FK)" style="shape=swimlane;rounded=1;html=1;horizontal=0;" vertex="1">
+          <mxGeometry x="1440" y="640" width="260" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="relUserAnimal" value="1 : N" edge="1" parent="1" source="entUser" target="entAnimal" style="endArrow=block;startArrow=oval;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relUserTreatmentFarmer" value="1 : N (farmer)" edge="1" parent="1" source="entUser" target="entTreatment" style="endArrow=block;startArrow=oval;dashed=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relUserTreatmentVet" value="1 : N (vet)" edge="1" parent="1" source="entUser" target="entTreatment" style="endArrow=block;startArrow=oval;dashed=1;strokeColor=#888888;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relAnimalTreatment" value="1 : N" edge="1" parent="1" source="entAnimal" target="entTreatment" style="endArrow=block;startArrow=oval;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relAnimalLabTest" value="1 : N" edge="1" parent="1" source="entAnimal" target="entLabTest" style="endArrow=block;startArrow=oval;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relUserLabTestFarmer" value="1 : N (farmer)" edge="1" parent="1" source="entUser" target="entLabTest" style="endArrow=block;startArrow=oval;dashed=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relUserLabTestOfficer" value="1 : N (lab)" edge="1" parent="1" source="entUser" target="entLabTest" style="endArrow=block;startArrow=oval;dashed=1;strokeColor=#888888;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relUserConsultFarmer" value="1 : N (farmer)" edge="1" parent="1" source="entUser" target="entConsultation" style="endArrow=block;startArrow=oval;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relUserConsultVet" value="1 : N (vet)" edge="1" parent="1" source="entUser" target="entConsultation" style="endArrow=block;startArrow=oval;dashed=1;strokeColor=#888888;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relConsultMessage" value="1 : N" edge="1" parent="1" source="entConsultation" target="entMessage" style="endArrow=block;startArrow=oval;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relUserMessage" value="1 : N (sender)" edge="1" parent="1" source="entUser" target="entMessage" style="endArrow=block;startArrow=oval;dashed=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relUserFarmerProfile" value="1 : 1 (farmer)" edge="1" parent="1" source="entUser" target="entFarmerProfile" style="endArrow=block;startArrow=block;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relUserVetProfile" value="1 : 1 (vet)" edge="1" parent="1" source="entUser" target="entVetProfile" style="endArrow=block;startArrow=block;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relUserAlert" value="1 : N" edge="1" parent="1" source="entUser" target="entAlert" style="endArrow=block;startArrow=oval;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relAnimalAlert" value="1 : N" edge="1" parent="1" source="entAnimal" target="entAlert" style="endArrow=block;startArrow=oval;dashed=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relTreatmentAlert" value="1 : N" edge="1" parent="1" source="entTreatment" target="entAlert" style="endArrow=block;startArrow=oval;dashed=1;strokeColor=#888888;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relLabTestAlert" value="1 : N" edge="1" parent="1" source="entLabTest" target="entAlert" style="endArrow=block;startArrow=oval;dashed=1;strokeColor=#888888;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relTreatmentBlockchain" value="1 : 1" edge="1" parent="1" source="entTreatment" target="entBlockchain" style="endArrow=block;startArrow=block;dashed=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relLabTestBlockchain" value="1 : 1" edge="1" parent="1" source="entLabTest" target="entBlockchain" style="endArrow=block;startArrow=block;dashed=1;strokeColor=#888888;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relAnimalHealthCard" value="1 : 1" edge="1" parent="1" source="entAnimal" target="entAnimalHealthCard" style="endArrow=block;startArrow=block;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relUserHealthCard" value="1 : N" edge="1" parent="1" source="entUser" target="entAnimalHealthCard" style="endArrow=block;startArrow=oval;dashed=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relAnimalTestOrder" value="1 : N" edge="1" parent="1" source="entAnimal" target="entTestOrder" style="endArrow=block;startArrow=oval;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relUserTestOrder" value="1 : N (farmer/vet/lab)" edge="1" parent="1" source="entUser" target="entTestOrder" style="endArrow=block;startArrow=oval;dashed=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relPrescriptionTestOrder" value="1 : N" edge="1" parent="1" source="entPrescription" target="entTestOrder" style="endArrow=block;startArrow=oval;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relAnimalPrescription" value="1 : N" edge="1" parent="1" source="entAnimal" target="entPrescription" style="endArrow=block;startArrow=oval;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relUserPrescriptionFarmer" value="1 : N (farmer)" edge="1" parent="1" source="entUser" target="entPrescription" style="endArrow=block;startArrow=oval;dashed=1;strokeColor=#888888;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="relUserPrescriptionVet" value="1 : N (vet)" edge="1" parent="1" source="entUser" target="entPrescription" style="endArrow=block;startArrow=oval;dashed=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

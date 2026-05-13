@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "274502012962",
+    "project_id": "jeevsarthi",
+    "storage_bucket": "jeevsarthi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:274502012962:android:1b741bd53de49eb4b1fa7b",
+        "android_client_info": {
+          "package_name": "com.jeevsarthi.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnQap24rOPvyxEOlznygbTMpJ7jm-aZIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

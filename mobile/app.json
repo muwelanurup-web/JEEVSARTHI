@@ -1,0 +1,76 @@
+{
+  "expo": {
+    "name": "JEEVSARTHI",
+    "slug": "jeevsarthi-mobile",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "backgroundColor": "#2E7D32",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.jeevsarthi.mobile",
+      "buildNumber": "1.0.0",
+      "infoPlist": {
+        "NSCameraUsageDescription": "App needs camera for video calls with veterinarians",
+        "NSMicrophoneUsageDescription": "App needs microphone for video calls"
+      }
+    },
+    "android": {
+      "package": "com.jeevsarthi.mobile",
+      "versionCode": 1,
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2E7D32"
+      },
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "MODIFY_AUDIO_SETTINGS",
+        "LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {},
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow JEEVSARTHI to access your camera to scan QR codes."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow JEEVSARTHI to access your location to find nearby vets and farmers."
+        }
+      ],
+      "expo-web-browser"
+    ],
+    "scheme": "jeevsarthi",
+    "newArchEnabled": true,
+    "jsEngine": "hermes",
+    "extra": {
+      "eas": {
+        "projectId": "59177623-04b4-4fcd-8f94-3e3ffc73ac87"
+      }
+    }
+  }
+}

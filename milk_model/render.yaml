@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: milk-model-api
+    env: python
+    plan: free  # Change to 'starter' or 'standard' for production
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: MILK_MODEL_API_KEY
+        sync: false  # Set this in Render dashboard (use a strong random key)
+      - key: ALLOWED_ORIGINS
+        value: https://jeevsarthi-server.onrender.com,http://localhost:5000
+      - key: PORT
+        fromService:
+          type: web
+          name: milk-model-api
+          property: port
+

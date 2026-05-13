@@ -1,0 +1,120 @@
+<svg width="1400" height="900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font-family: Arial, sans-serif; font-size: 24px; font-weight: bold; fill: #ffffff; }
+      .label { font-family: Arial, sans-serif; font-size: 12px; fill: #ffffff; }
+      .label-dark { font-family: Arial, sans-serif; font-size: 12px; fill: #000000; }
+      .arrow { stroke: #ffffff; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+      .arrow-dashed { stroke: #ffffff; stroke-width: 2; fill: none; stroke-dasharray: 5,5; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#ffffff" />
+    </marker>
+  </defs>
+  
+  <!-- Black Background -->
+  <rect width="1400" height="900" fill="#000000"/>
+  
+  <!-- Title -->
+  <text x="700" y="30" text-anchor="middle" class="title">JEEVSARTHI - System Architecture</text>
+  
+  <!-- Client Layer -->
+  <rect x="80" y="80" width="160" height="70" rx="5" fill="#4CAF50" stroke="#ffffff" stroke-width="2"/>
+  <text x="160" y="110" text-anchor="middle" class="label">Web Client</text>
+  <text x="160" y="130" text-anchor="middle" class="label">(React + Tailwind)</text>
+  
+  <rect x="80" y="180" width="160" height="70" rx="5" fill="#2196F3" stroke="#ffffff" stroke-width="2"/>
+  <text x="160" y="210" text-anchor="middle" class="label">Mobile App</text>
+  <text x="160" y="230" text-anchor="middle" class="label">(React Native)</text>
+  
+  <!-- API Server -->
+  <rect x="360" y="120" width="220" height="80" rx="5" fill="#FF9800" stroke="#ffffff" stroke-width="2"/>
+  <text x="470" y="150" text-anchor="middle" class="label-dark">Node.js Server</text>
+  <text x="470" y="170" text-anchor="middle" class="label-dark">(Express API, Port 5000)</text>
+  
+  <!-- Auth Services -->
+  <rect x="640" y="40" width="220" height="180" rx="5" fill="#424242" stroke="#ffffff" stroke-width="2"/>
+  <text x="750" y="60" text-anchor="middle" class="label" font-weight="bold">Auth &amp; Security</text>
+  
+  <rect x="650" y="80" width="200" height="35" rx="3" fill="#616161" stroke="#ffffff" stroke-width="1"/>
+  <text x="750" y="100" text-anchor="middle" class="label">JWT Auth</text>
+  
+  <rect x="650" y="120" width="200" height="35" rx="3" fill="#616161" stroke="#ffffff" stroke-width="1"/>
+  <text x="750" y="140" text-anchor="middle" class="label">Google OAuth</text>
+  
+  <rect x="650" y="160" width="200" height="35" rx="3" fill="#616161" stroke="#ffffff" stroke-width="1"/>
+  <text x="750" y="180" text-anchor="middle" class="label">DID Auth / Phone Auth</text>
+  
+  <rect x="650" y="200" width="200" height="35" rx="3" fill="#616161" stroke="#ffffff" stroke-width="1"/>
+  <text x="750" y="220" text-anchor="middle" class="label">Firebase (Mobile Auth)</text>
+  
+  <!-- Core Services -->
+  <rect x="360" y="240" width="260" height="230" rx="5" fill="#424242" stroke="#ffffff" stroke-width="2"/>
+  <text x="490" y="260" text-anchor="middle" class="label" font-weight="bold">Core Backend Services</text>
+  
+  <rect x="370" y="280" width="240" height="30" rx="3" fill="#616161" stroke="#ffffff" stroke-width="1"/>
+  <text x="490" y="300" text-anchor="middle" class="label">Auth Service</text>
+  
+  <rect x="370" y="315" width="240" height="30" rx="3" fill="#616161" stroke="#ffffff" stroke-width="1"/>
+  <text x="490" y="335" text-anchor="middle" class="label">Animal Service</text>
+  
+  <rect x="370" y="350" width="240" height="30" rx="3" fill="#616161" stroke="#ffffff" stroke-width="1"/>
+  <text x="490" y="370" text-anchor="middle" class="label">Treatment Service</text>
+  
+  <rect x="370" y="385" width="240" height="30" rx="3" fill="#616161" stroke="#ffffff" stroke-width="1"/>
+  <text x="490" y="405" text-anchor="middle" class="label">Consultation &amp; Chat Service</text>
+  
+  <rect x="370" y="420" width="240" height="30" rx="3" fill="#616161" stroke="#ffffff" stroke-width="1"/>
+  <text x="490" y="440" text-anchor="middle" class="label">Lab &amp; MRL Service</text>
+  
+  <rect x="370" y="455" width="240" height="30" rx="3" fill="#616161" stroke="#ffffff" stroke-width="1"/>
+  <text x="490" y="475" text-anchor="middle" class="label">Alert &amp; Notification Service</text>
+  
+  <!-- External Services -->
+  <rect x="680" y="260" width="260" height="210" rx="5" fill="#424242" stroke="#ffffff" stroke-width="2"/>
+  <text x="810" y="280" text-anchor="middle" class="label" font-weight="bold">External / Supporting Services</text>
+  
+  <rect x="690" y="300" width="240" height="40" rx="3" fill="#9C27B0" stroke="#ffffff" stroke-width="1"/>
+  <text x="810" y="320" text-anchor="middle" class="label">ML Service</text>
+  <text x="810" y="335" text-anchor="middle" class="label">(Python Flask, /ml/predict)</text>
+  
+  <rect x="690" y="345" width="240" height="35" rx="3" fill="#616161" stroke="#ffffff" stroke-width="1"/>
+  <text x="810" y="365" text-anchor="middle" class="label">Face Recognition Service</text>
+  
+  <rect x="690" y="385" width="240" height="35" rx="3" fill="#F44336" stroke="#ffffff" stroke-width="1"/>
+  <text x="810" y="405" text-anchor="middle" class="label">Socket.IO</text>
+  <text x="810" y="420" text-anchor="middle" class="label">(Real-time Alerts/Chat)</text>
+  
+  <rect x="690" y="425" width="240" height="35" rx="3" fill="#616161" stroke="#ffffff" stroke-width="1"/>
+  <text x="810" y="445" text-anchor="middle" class="label">SMS / WhatsApp (Twilio / MSG91)</text>
+  
+  <!-- Data Layer -->
+  <rect x="360" y="520" width="580" height="160" rx="5" fill="#212121" stroke="#ffffff" stroke-width="2"/>
+  
+  <ellipse cx="490" cy="600" rx="110" ry="40" fill="#47A248" stroke="#ffffff" stroke-width="2"/>
+  <text x="490" y="595" text-anchor="middle" class="label" font-weight="bold">MongoDB</text>
+  <text x="490" y="610" text-anchor="middle" class="label">(Users, Animals,</text>
+  <text x="490" y="625" text-anchor="middle" class="label">Treatments, etc.)</text>
+  
+  <ellipse cx="770" cy="600" rx="110" ry="40" fill="#795548" stroke="#ffffff" stroke-width="2"/>
+  <text x="770" y="595" text-anchor="middle" class="label" font-weight="bold">BlockchainRecord</text>
+  <text x="770" y="610" text-anchor="middle" class="label">(SHA256 Hashes +</text>
+  <text x="770" y="625" text-anchor="middle" class="label">QR Traceability)</text>
+  
+  <!-- Background Jobs -->
+  <rect x="80" y="520" width="220" height="70" rx="5" fill="#FFC107" stroke="#ffffff" stroke-width="2"/>
+  <text x="190" y="550" text-anchor="middle" class="label-dark" font-weight="bold">Cron Jobs</text>
+  <text x="190" y="570" text-anchor="middle" class="label-dark">(Withdrawal Check, Alerts)</text>
+  
+  <!-- Arrows -->
+  <line x1="240" y1="115" x2="360" y2="160" class="arrow"/>
+  <line x1="240" y1="215" x2="360" y2="160" class="arrow"/>
+  <line x1="580" y1="160" x2="640" y2="130" class="arrow-dashed"/>
+  <line x1="580" y1="200" x2="580" y2="240" class="arrow"/>
+  <line x1="620" y1="355" x2="680" y2="365" class="arrow-dashed"/>
+  <line x1="620" y1="520" x2="620" y2="520" class="arrow"/>
+  <line x1="810" y1="470" x2="810" y2="520" class="arrow-dashed"/>
+  <line x1="190" y1="590" x2="490" y2="640" class="arrow-dashed"/>
+  <line x1="190" y1="520" x2="490" y2="480" class="arrow-dashed"/>
+</svg>
+
